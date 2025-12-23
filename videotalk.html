@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Democracyroutes - Videotalk</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="app-page">
+    <nav class="topbar">
+      <a class="brand" href="index.html">
+        <img src="favicon.png" alt="Democracyroutes logo" />
+        Democracyroutes
+      </a>
+      <div class="menu">
+        <a href="deepgram.html">Deepgram</a>
+        <a href="analyze.html">Analyze</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="realtime.html">Realtime</a>
+        <a href="vosk.html">Vosk</a>
+        <a class="is-active" href="videotalk.html">Videotalk</a>
+        <a href="workflow.html">Workflow</a>
+        <a href="organizer.html">Organizer</a>
+      </div>
+      <a class="btn small" href="index.html">Home</a>
+    </nav>
+
+    <main class="app-main">
+      <article class="app-panel is-active">
+        <div class="app-panel-head">
+          <h3>Videotalk</h3>
+          <span>http://localhost:3015</span>
+        </div>
+        <iframe title="Videotalk" src="http://localhost:3015" loading="lazy"></iframe>
+      </article>
+    </main>
+
+    <footer>
+      <p>Democracyroutes. Modular civic tooling, united in one cockpit.</p>
+    </footer>
+  </body>
+</html>

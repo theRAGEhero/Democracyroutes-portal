@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Democracyroutes</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="topbar">
+      <a class="brand" href="index.html">
+        <img src="favicon.png" alt="Democracyroutes logo" />
+        Democracyroutes
+      </a>
+      <div class="menu">
+        <a href="deepgram.html">Deepgram</a>
+        <a href="analyze.html">Analyze</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="realtime.html">Realtime</a>
+        <a href="vosk.html">Vosk</a>
+        <a href="videotalk.html">Videotalk</a>
+        <a href="workflow.html">Workflow</a>
+        <a href="organizer.html">Organizer</a>
+      </div>
+      <a class="btn small" href="#apps">All apps</a>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Unified workspace</p>
+        <h1>Democracyroutes</h1>
+        <p class="subtitle">
+          A single launchpad for modular civic tools. Keep each app independent,
+          run them together, and navigate everything from one place.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#apps">Explore apps</a>
+          <a class="btn ghost" href="#ops">Ops notes</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="hero-card-title">Local stack</p>
+        <p class="hero-card-body">
+          Start all services with a single script and jump to any module in one
+          click.
+        </p>
+        <div class="hero-card-meta">
+          <span>Ports 3000-3005, 3008, 3011-3012, 3015</span>
+          <span>Portal 3010</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="apps" class="section">
+        <div class="section-head">
+          <h2>Apps</h2>
+          <p>Each module runs on its own port. Open them in new tabs.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="card-top">
+              <h3>Deepgram Modular</h3>
+              <span class="tag">Transcription</span>
+            </div>
+            <p>
+              Capture audio, manage rounds, and generate structured transcripts
+              with speaker metadata.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3000/rounds" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3000/rounds</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Analyze Tables</h3>
+              <span class="tag">Insight</span>
+            </div>
+            <p>
+              Aggregate rounds and run Gemini analysis for themes, conflicts, and
+              consensus.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3001" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3001</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>DR Calendar</h3>
+              <span class="tag">Scheduling</span>
+            </div>
+            <p>
+              Shared calendar views and event coordination for sessions and
+              community planning.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3012" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3012</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Realtime Visualizer</h3>
+              <span class="tag">Live Insights</span>
+            </div>
+            <p>
+              Monitor live deliberation signals and visual cues while sessions
+              are in motion.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3008" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3008</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Vosk Modular</h3>
+              <span class="tag">Alt STT</span>
+            </div>
+            <p>
+              Alternate speech-to-text flow. Keep it running in parallel for
+              comparison or offline testing.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3011/rounds" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3011/rounds</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Videotalk</h3>
+              <span class="tag">Calls</span>
+            </div>
+            <p>
+              Video meeting rooms for remote deliberation, check-ins, and
+              facilitator sessions.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3015" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3015</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Workflow Editor</h3>
+              <span class="tag">Orchestration</span>
+            </div>
+            <p>
+              Design and persist workflow modules with the local SQLite-backed
+              editor.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3004" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3004</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Organizer</h3>
+              <span class="tag">Sessions</span>
+            </div>
+            <p>
+              Generate session rounds, manage QR links, and coordinate
+              participation logistics.
+            </p>
+            <div class="card-links">
+              <a class="btn small" href="http://localhost:3005" target="_blank" rel="noreferrer">
+                Open app
+              </a>
+              <span class="port">localhost:3005</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Democracyroutes. Modular civic tooling, united in one cockpit.</p>
+    </footer>
+
+  </body>
+</html>
